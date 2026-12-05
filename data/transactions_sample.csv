@@ -1,0 +1,426 @@
+transaction_date,description,merchant,category,amount,payment_method
+2026-06-01,Mobile load,MobileOne,Bills,305.50,E-wallet
+2026-06-01,Iced latte,Corner Cafe,Food,185.25,Cash
+2026-06-02,Coffee,Corner Cafe,Food,120.25,Debit card
+2026-06-02,Lunch with friends,Golden Spoon Diner,Food,345.25,E-wallet
+2026-06-03,Ramen,Noodle House,Food,330.00,E-wallet
+2026-06-04,Dinner,Golden Spoon Diner,Food,180.75,Cash
+2026-06-04,Dinner,Noodle House,Food,340.75,E-wallet
+2026-06-05,Internet bill,FiberNet Internet,Bills,1299.00,Debit card
+2026-06-05,Bus fare,City Bus,Transport,35.00,E-wallet
+2026-06-06,Textbook,Book Nook,Education,620.75,E-wallet
+2026-06-06,Ramen,Noodle House,Food,315.00,Debit card
+2026-06-06,Ride to school,QuickRide,Transport,260.50,E-wallet
+2026-06-07,Train fare,Metro Rail,Transport,250.50,E-wallet
+2026-06-07,Lunch with friends,Golden Spoon Diner,Food,415.50,Cash
+2026-06-08,Fuel,FuelUp Station,Transport,685.00,E-wallet
+2026-06-08,Fuel,FuelUp Station,Transport,755.00,E-wallet
+2026-06-08,Train fare,Metro Rail,Transport,70.00,E-wallet
+2026-06-09,Pizza slice,Pizza Corner,Food,400.25,Cash
+2026-06-09,Train card top-up,Metro Rail,Transport,240.50,Cash
+2026-06-10,Electricity bill,PowerGrid Electric,Bills,1920.75,E-wallet
+2026-06-10,School supplies,Book Nook,Education,1375.50,Debit card
+2026-06-10,Ride home,QuickRide,Transport,350.25,E-wallet
+2026-06-11,Fuel,FuelUp Station,Transport,580.50,E-wallet
+2026-06-12,Water bill,AquaFlow Water,Bills,315.25,E-wallet
+2026-06-12,Weekly groceries,FreshMart,Groceries,805.75,Debit card
+2026-06-13,Snacks,Campus Canteen,Food,155.25,Cash
+2026-06-13,Bread and eggs,Neighborhood Store,Groceries,175.75,Debit card
+2026-06-14,Lunch,Golden Spoon Diner,Food,250.25,E-wallet
+2026-06-14,Lunch,Golden Spoon Diner,Food,170.00,Cash
+2026-06-14,Breakfast,Corner Cafe,Food,100.00,Cash
+2026-06-15,Streaming subscription,StreamPlus,Entertainment,199.00,E-wallet
+2026-06-15,Snacks,Campus Canteen,Food,85.75,E-wallet
+2026-06-15,Iced latte,Corner Cafe,Food,145.75,E-wallet
+2026-06-16,Movie ticket,StarCinema,Entertainment,270.50,E-wallet
+2026-06-16,Lunch with friends,Golden Spoon Diner,Food,285.75,Cash
+2026-06-17,Train card top-up,Metro Rail,Transport,250.25,Cash
+2026-06-17,Lunch,Campus Canteen,Food,155.00,Cash
+2026-06-18,Ride home,QuickRide,Transport,390.00,E-wallet
+2026-06-18,Pizza slice,Pizza Corner,Food,610.75,Cash
+2026-06-19,Fuel,FuelUp Station,Transport,635.00,Cash
+2026-06-19,Train card top-up,Metro Rail,Transport,45.25,E-wallet
+2026-06-20,Medicine,CarePlus Pharmacy,Health,870.00,Cash
+2026-06-20,Iced latte,Corner Cafe,Food,200.75,Cash
+2026-06-20,Printing,PrintPoint,Education,75.00,Debit card
+2026-06-21,Snacks,Campus Canteen,Food,155.00,E-wallet
+2026-06-21,Pizza night,Pizza Corner,Food,475.50,E-wallet
+2026-06-22,Medicine,CarePlus Pharmacy,Health,455.25,Cash
+2026-06-22,Lunch with friends,Golden Spoon Diner,Food,230.50,Cash
+2026-06-23,Dinner,Golden Spoon Diner,Food,400.50,Debit card
+2026-06-24,Bus fare,City Bus,Transport,45.00,E-wallet
+2026-06-24,Iced latte,Corner Cafe,Food,160.50,Cash
+2026-06-24,Bus fare,City Bus,Transport,35.50,E-wallet
+2026-06-25,Coffee,Corner Cafe,Food,170.50,Cash
+2026-06-25,Lunch with friends,Golden Spoon Diner,Food,445.00,E-wallet
+2026-06-26,Fruits and vegetables,Green Market,Groceries,255.00,Debit card
+2026-06-26,Ramen,Noodle House,Food,265.00,Cash
+2026-06-27,Movie with friends,StarCinema,Entertainment,325.00,E-wallet
+2026-06-27,Snacks,Campus Canteen,Food,155.00,Cash
+2026-06-27,Movie with friends,StarCinema,Entertainment,260.50,Debit card
+2026-06-28,Movie with friends,StarCinema,Entertainment,305.00,Debit card
+2026-06-28,Pizza slice,Pizza Corner,Food,280.00,Cash
+2026-06-28,Dinner,Golden Spoon Diner,Food,250.00,Cash
+2026-06-29,Fuel,FuelUp Station,Transport,1155.00,E-wallet
+2026-06-29,Ramen,Noodle House,Food,200.75,E-wallet
+2026-06-30,Bread and eggs,Neighborhood Store,Groceries,245.00,Debit card
+2026-06-30,Movie with friends,StarCinema,Entertainment,265.75,E-wallet
+2026-06-30,Ride home,QuickRide,Transport,250.50,Debit card
+2026-07-01,Phone plan,MobileOne,Bills,500.00,E-wallet
+2026-07-01,Pizza slice,Pizza Corner,Food,335.50,E-wallet
+2026-07-01,Pizza slice,Pizza Corner,Food,480.00,Debit card
+2026-07-02,Lunch,Campus Canteen,Food,90.00,E-wallet
+2026-07-02,Fruits and vegetables,Green Market,Groceries,430.75,E-wallet
+2026-07-03,Ride to mall,QuickRide,Transport,145.25,Debit card
+2026-07-03,Lunch with friends,Golden Spoon Diner,Food,245.00,Cash
+2026-07-04,Pizza night,Pizza Corner,Food,360.25,Cash
+2026-07-04,Drinks,Neighborhood Store,Groceries,125.00,Cash
+2026-07-05,Internet bill,FiberNet Internet,Bills,1299.00,Debit card
+2026-07-05,Snacks,Campus Canteen,Food,65.00,Cash
+2026-07-05,Fuel,FuelUp Station,Transport,1165.75,Debit card
+2026-07-06,Home items,Online Bazaar,Shopping,1360.75,Debit card
+2026-07-06,Lunch with friends,Golden Spoon Diner,Food,235.25,E-wallet
+2026-07-07,Pizza night,Pizza Corner,Food,500.00,Cash
+2026-07-07,Lunch,Campus Canteen,Food,75.00,E-wallet
+2026-07-07,Ride to school,QuickRide,Transport,245.50,E-wallet
+2026-07-08,Dinner,Golden Spoon Diner,Food,265.25,Cash
+2026-07-08,Home items,Online Bazaar,Shopping,795.50,Debit card
+2026-07-09,USB drive,TechZone,Shopping,1410.25,Cash
+2026-07-10,Electricity bill,PowerGrid Electric,Bills,1730.75,E-wallet
+2026-07-10,Pizza night,Pizza Corner,Food,565.00,Debit card
+2026-07-10,Fuel,FuelUp Station,Transport,560.75,Cash
+2026-07-11,Dinner,Noodle House,Food,245.75,E-wallet
+2026-07-11,Pizza slice,Pizza Corner,Food,520.75,Cash
+2026-07-11,Phone charger,TechZone,Shopping,1410.00,Debit card
+2026-07-12,Water bill,AquaFlow Water,Bills,495.00,E-wallet
+2026-07-12,Iced latte,Corner Cafe,Food,110.00,E-wallet
+2026-07-12,Ride home,QuickRide,Transport,330.50,Cash
+2026-07-13,Train fare,Metro Rail,Transport,290.00,Debit card
+2026-07-13,Dinner,Noodle House,Food,260.00,Cash
+2026-07-14,Ride to school,QuickRide,Transport,330.50,Debit card
+2026-07-14,Online order,Online Bazaar,Shopping,620.75,Debit card
+2026-07-15,Streaming subscription,StreamPlus,Entertainment,199.00,Debit card
+2026-07-15,Pizza slice,Pizza Corner,Food,175.50,E-wallet
+2026-07-15,Snacks,Neighborhood Store,Groceries,195.50,Debit card
+2026-07-15,Home items,Online Bazaar,Shopping,780.25,Debit card
+2026-07-16,Shoes,StyleHub,Shopping,2245.00,Debit card
+2026-07-16,Fuel,FuelUp Station,Transport,520.50,Cash
+2026-07-17,Dinner,Noodle House,Food,235.25,Cash
+2026-07-17,Ride to school,QuickRide,Transport,190.75,E-wallet
+2026-07-18,Fruits and vegetables,Green Market,Groceries,525.75,Debit card
+2026-07-18,Groceries,FreshMart,Groceries,955.00,E-wallet
+2026-07-18,Bus fare,City Bus,Transport,30.50,E-wallet
+2026-07-18,New laptop,TechZone,Shopping,32999.00,Debit card
+2026-07-19,Bus fare,City Bus,Transport,25.50,E-wallet
+2026-07-19,Dinner,Golden Spoon Diner,Food,185.25,Cash
+2026-07-19,Pizza slice,Pizza Corner,Food,505.25,Debit card
+2026-07-19,Coffee,Corner Cafe,Food,130.50,Cash
+2026-07-20,Lunch,Campus Canteen,Food,85.00,E-wallet
+2026-07-20,Lunch with friends,Golden Spoon Diner,Food,410.75,Cash
+2026-07-21,Fuel,FuelUp Station,Transport,810.00,Cash
+2026-07-22,Online course,LearnOnline,Education,1730.75,E-wallet
+2026-07-22,Coffee,Corner Cafe,Food,110.25,Cash
+2026-07-23,School supplies,Book Nook,Education,1165.25,Debit card
+2026-07-24,Snacks,Campus Canteen,Food,105.75,Cash
+2026-07-25,Train fare,Metro Rail,Transport,285.00,E-wallet
+2026-07-25,Coffee,Corner Cafe,Food,120.25,Cash
+2026-07-25,Pizza slice,Pizza Corner,Food,485.75,Cash
+2026-07-26,Dinner,Noodle House,Food,195.00,Cash
+2026-07-26,Fruits and vegetables,Green Market,Groceries,415.25,E-wallet
+2026-07-27,Ramen,Noodle House,Food,195.00,Cash
+2026-07-27,Bus fare,City Bus,Transport,20.50,E-wallet
+2026-07-27,Photocopy,PrintPoint,Education,60.25,Cash
+2026-07-28,Fruits and vegetables,Green Market,Groceries,215.00,Debit card
+2026-07-28,Train card top-up,Metro Rail,Transport,185.00,E-wallet
+2026-07-29,Bus fare,City Bus,Transport,45.75,E-wallet
+2026-07-29,Online course,LearnOnline,Education,1110.50,Cash
+2026-07-30,Pizza slice,Pizza Corner,Food,470.75,E-wallet
+2026-07-31,Bus fare,City Bus,Transport,25.75,E-wallet
+2026-08-01,Mobile load,MobileOne,Bills,495.25,Debit card
+2026-08-01,Snacks,Campus Canteen,Food,120.75,E-wallet
+2026-08-01,Groceries,FreshMart,Groceries,1480.50,Debit card
+2026-08-02,Lunch,Campus Canteen,Food,130.50,E-wallet
+2026-08-02,Pizza night,Pizza Corner,Food,240.00,E-wallet
+2026-08-03,Ride home,QuickRide,Transport,400.50,E-wallet
+2026-08-03,Semester books,Book Nook,Education,4850.00,Debit card
+2026-08-04,Pizza slice,Pizza Corner,Food,250.25,Cash
+2026-08-04,Lunch,Campus Canteen,Food,145.50,E-wallet
+2026-08-04,Snacks,Campus Canteen,Food,140.50,Cash
+2026-08-05,Internet bill,FiberNet Internet,Bills,1299.00,E-wallet
+2026-08-05,Bus fare,City Bus,Transport,30.25,E-wallet
+2026-08-05,Bus fare,City Bus,Transport,45.00,Debit card
+2026-08-06,Pizza night,Pizza Corner,Food,290.75,E-wallet
+2026-08-06,Dinner,Golden Spoon Diner,Food,440.00,E-wallet
+2026-08-07,Breakfast,Corner Cafe,Food,105.75,Cash
+2026-08-07,Bread and eggs,Neighborhood Store,Groceries,245.00,Debit card
+2026-08-08,Pizza night,Pizza Corner,Food,570.25,E-wallet
+2026-08-08,Photocopy,PrintPoint,Education,105.00,Debit card
+2026-08-08,Ramen,Noodle House,Food,330.75,Cash
+2026-08-09,Groceries,FreshMart,Groceries,865.50,Cash
+2026-08-09,Breakfast,Corner Cafe,Food,135.75,Cash
+2026-08-09,Pizza night,Pizza Corner,Food,210.00,Debit card
+2026-08-09,Game purchase,GameVault,Entertainment,795.25,E-wallet
+2026-08-10,Electricity bill,PowerGrid Electric,Bills,1955.50,Debit card
+2026-08-10,Fuel,FuelUp Station,Transport,975.00,Cash
+2026-08-10,Dinner,Noodle House,Food,310.75,Cash
+2026-08-11,Shoes,StyleHub,Shopping,2185.00,E-wallet
+2026-08-11,Dinner,Noodle House,Food,380.50,Cash
+2026-08-12,Water bill,AquaFlow Water,Bills,380.25,E-wallet
+2026-08-12,Snacks,Neighborhood Store,Groceries,165.50,E-wallet
+2026-08-12,Bus fare,City Bus,Transport,35.00,E-wallet
+2026-08-13,Ramen,Noodle House,Food,200.50,E-wallet
+2026-08-13,Weekly groceries,FreshMart,Groceries,810.25,E-wallet
+2026-08-14,Bus fare,City Bus,Transport,25.75,E-wallet
+2026-08-14,Snacks,Neighborhood Store,Groceries,140.00,Cash
+2026-08-15,Streaming subscription,StreamPlus,Entertainment,199.00,Debit card
+2026-08-15,Pizza night,Pizza Corner,Food,260.00,E-wallet
+2026-08-15,Dinner,Noodle House,Food,345.50,Cash
+2026-08-15,Fuel,FuelUp Station,Transport,935.25,E-wallet
+2026-08-16,Iced latte,Corner Cafe,Food,195.50,E-wallet
+2026-08-16,Coffee,Corner Cafe,Food,130.75,Cash
+2026-08-16,Lunch,Campus Canteen,Food,100.50,E-wallet
+2026-08-17,Ride home,QuickRide,Transport,315.75,Debit card
+2026-08-17,Ramen,Noodle House,Food,320.00,E-wallet
+2026-08-18,Online course,LearnOnline,Education,1970.50,Debit card
+2026-08-18,In-game items,GameVault,Entertainment,185.50,E-wallet
+2026-08-19,Online course,LearnOnline,Education,1495.25,Cash
+2026-08-20,Weekly groceries,FreshMart,Groceries,1860.00,Cash
+2026-08-21,Lunch,Golden Spoon Diner,Food,250.00,Debit card
+2026-08-21,Lunch,Golden Spoon Diner,Food,310.00,Cash
+2026-08-22,Movie ticket,StarCinema,Entertainment,375.00,Cash
+2026-08-22,Dinner,Golden Spoon Diner,Food,165.75,E-wallet
+2026-08-22,Breakfast,Corner Cafe,Food,150.50,E-wallet
+2026-08-22,Fuel,FuelUp Station,Transport,1160.00,E-wallet
+2026-08-23,Train fare,Metro Rail,Transport,300.75,E-wallet
+2026-08-23,Fuel,FuelUp Station,Transport,550.00,E-wallet
+2026-08-23,Train fare,Metro Rail,Transport,105.25,E-wallet
+2026-08-24,Snacks,Campus Canteen,Food,105.25,E-wallet
+2026-08-24,Iced latte,Corner Cafe,Food,175.25,Cash
+2026-08-24,Dinner,Golden Spoon Diner,Food,250.75,E-wallet
+2026-08-25,Drinks,Neighborhood Store,Groceries,105.50,E-wallet
+2026-08-25,Photocopy,PrintPoint,Education,15.00,Cash
+2026-08-26,Ramen,Noodle House,Food,290.25,E-wallet
+2026-08-26,Train card top-up,Metro Rail,Transport,125.75,Cash
+2026-08-27,Bus fare,City Bus,Transport,30.00,Cash
+2026-08-27,Ride to school,QuickRide,Transport,225.25,E-wallet
+2026-08-28,Fruits and vegetables,Green Market,Groceries,605.25,Debit card
+2026-08-29,Train card top-up,Metro Rail,Transport,40.50,E-wallet
+2026-08-29,Doctor consultation,City Clinic,Health,625.00,Debit card
+2026-08-29,Train fare,Metro Rail,Transport,230.00,Cash
+2026-08-30,Fuel,FuelUp Station,Transport,820.00,E-wallet
+2026-08-30,Ramen,Noodle House,Food,355.00,Cash
+2026-08-30,Weekly groceries,FreshMart,Groceries,1035.75,Debit card
+2026-08-30,Fuel,FuelUp Station,Transport,650.25,Cash
+2026-08-31,Dinner,Noodle House,Food,285.50,Cash
+2026-08-31,Lunch,Campus Canteen,Food,60.50,Cash
+2026-09-01,Mobile load,MobileOne,Bills,530.50,E-wallet
+2026-09-01,Pizza night,Pizza Corner,Food,190.25,Cash
+2026-09-02,Bus fare,City Bus,Transport,25.00,E-wallet
+2026-09-02,Breakfast,Corner Cafe,Food,165.25,E-wallet
+2026-09-03,Bus fare,City Bus,Transport,25.50,Cash
+2026-09-03,Home items,Online Bazaar,Shopping,1275.50,E-wallet
+2026-09-03,Coffee,Corner Cafe,Food,145.75,E-wallet
+2026-09-04,Dinner,Noodle House,Food,225.00,Cash
+2026-09-05,Internet bill,FiberNet Internet,Bills,1299.00,Debit card
+2026-09-05,Dinner,Noodle House,Food,325.00,Cash
+2026-09-05,Ramen,Noodle House,Food,215.00,Cash
+2026-09-05,Pizza slice,Pizza Corner,Food,520.25,E-wallet
+2026-09-06,Doctor consultation,City Clinic,Health,605.00,E-wallet
+2026-09-06,Dinner,Noodle House,Food,300.50,E-wallet
+2026-09-06,Pizza slice,Pizza Corner,Food,140.50,Cash
+2026-09-06,Iced latte,Corner Cafe,Food,165.75,E-wallet
+2026-09-07,Train card top-up,Metro Rail,Transport,275.25,E-wallet
+2026-09-07,Pizza night,Pizza Corner,Food,630.75,Cash
+2026-09-08,School supplies,Book Nook,Education,1000.00,Cash
+2026-09-08,Bread and eggs,Neighborhood Store,Groceries,150.00,E-wallet
+2026-09-09,Doctor consultation,City Clinic,Health,1040.25,Cash
+2026-09-09,Fruits and vegetables,Green Market,Groceries,235.00,Debit card
+2026-09-10,Electricity bill,PowerGrid Electric,Bills,1740.25,E-wallet
+2026-09-10,Dinner,Golden Spoon Diner,Food,245.75,Cash
+2026-09-10,Train card top-up,Metro Rail,Transport,180.50,Cash
+2026-09-11,Fruits and vegetables,Green Market,Groceries,525.75,Debit card
+2026-09-11,Dinner,Noodle House,Food,215.00,E-wallet
+2026-09-11,Online course,LearnOnline,Education,840.00,Cash
+2026-09-12,Water bill,AquaFlow Water,Bills,390.00,Debit card
+2026-09-12,Online order,Online Bazaar,Shopping,1045.25,E-wallet
+2026-09-12,Ride to school,QuickRide,Transport,175.25,Cash
+2026-09-12,Groceries,FreshMart,Groceries,1185.00,Debit card
+2026-09-13,Pizza night,Pizza Corner,Food,405.50,E-wallet
+2026-09-13,Movie with friends,StarCinema,Entertainment,485.25,Debit card
+2026-09-13,Bus fare,City Bus,Transport,30.75,Cash
+2026-09-14,Shoes,StyleHub,Shopping,460.75,Debit card
+2026-09-15,Streaming subscription,StreamPlus,Entertainment,199.00,Debit card
+2026-09-15,Dinner,Golden Spoon Diner,Food,285.25,Cash
+2026-09-16,Dinner,Golden Spoon Diner,Food,415.00,E-wallet
+2026-09-16,Snacks,Campus Canteen,Food,85.00,E-wallet
+2026-09-17,Iced latte,Corner Cafe,Food,175.00,Cash
+2026-09-18,Pizza night,Pizza Corner,Food,520.75,E-wallet
+2026-09-19,Coffee,Corner Cafe,Food,125.00,E-wallet
+2026-09-19,Photocopy,PrintPoint,Education,20.50,Cash
+2026-09-19,Coffee,Corner Cafe,Food,145.25,E-wallet
+2026-09-20,Pizza night,Pizza Corner,Food,455.25,Cash
+2026-09-20,Drinks,Neighborhood Store,Groceries,40.50,E-wallet
+2026-09-21,Iced latte,Corner Cafe,Food,215.00,E-wallet
+2026-09-21,Train card top-up,Metro Rail,Transport,265.00,E-wallet
+2026-09-22,Breakfast,Corner Cafe,Food,195.50,Cash
+2026-09-22,Fruits and vegetables,Green Market,Groceries,585.50,Cash
+2026-09-23,Ramen,Noodle House,Food,345.75,E-wallet
+2026-09-24,Lunch,Golden Spoon Diner,Food,365.75,Cash
+2026-09-24,Coffee,Corner Cafe,Food,205.50,Cash
+2026-09-24,Fuel,FuelUp Station,Transport,525.00,E-wallet
+2026-09-25,Movie with friends,StarCinema,Entertainment,345.50,Debit card
+2026-09-25,In-game items,GameVault,Entertainment,1350.75,Debit card
+2026-09-26,Fuel,FuelUp Station,Transport,1145.25,E-wallet
+2026-09-26,Home items,Online Bazaar,Shopping,255.25,E-wallet
+2026-09-27,Coffee,Corner Cafe,Food,135.50,Cash
+2026-09-27,Pizza night,Pizza Corner,Food,485.50,E-wallet
+2026-09-27,Dinner,Noodle House,Food,235.00,Cash
+2026-09-28,Bus fare,City Bus,Transport,45.00,Debit card
+2026-09-28,Fuel,FuelUp Station,Transport,590.00,E-wallet
+2026-09-28,Lunch,Campus Canteen,Food,120.75,E-wallet
+2026-09-29,Iced latte,Corner Cafe,Food,110.50,E-wallet
+2026-09-29,Ramen,Noodle House,Food,370.00,Cash
+2026-09-30,Train card top-up,Metro Rail,Transport,240.75,E-wallet
+2026-09-30,Online course,LearnOnline,Education,800.00,Cash
+2026-10-01,Phone plan,MobileOne,Bills,350.75,E-wallet
+2026-10-01,Online course,LearnOnline,Education,1565.25,Debit card
+2026-10-01,Ramen,Noodle House,Food,320.00,E-wallet
+2026-10-01,Train fare,Metro Rail,Transport,245.00,E-wallet
+2026-10-02,Snacks,Campus Canteen,Food,105.25,Cash
+2026-10-03,Movie with friends,StarCinema,Entertainment,390.75,Debit card
+2026-10-03,Pizza night,Pizza Corner,Food,185.50,Cash
+2026-10-03,Snacks,Campus Canteen,Food,75.25,Debit card
+2026-10-04,Groceries,FreshMart,Groceries,1405.00,Cash
+2026-10-04,Bus fare,City Bus,Transport,20.00,E-wallet
+2026-10-05,Internet bill,FiberNet Internet,Bills,1299.00,E-wallet
+2026-10-05,Snacks,Campus Canteen,Food,75.50,Debit card
+2026-10-05,Ride to mall,QuickRide,Transport,400.00,Cash
+2026-10-06,Bus fare,City Bus,Transport,40.00,Cash
+2026-10-06,Snacks,Campus Canteen,Food,125.25,E-wallet
+2026-10-06,Train card top-up,Metro Rail,Transport,270.25,E-wallet
+2026-10-07,Online course,LearnOnline,Education,1705.75,E-wallet
+2026-10-07,Train fare,Metro Rail,Transport,150.75,E-wallet
+2026-10-07,Lunch,Campus Canteen,Food,90.50,E-wallet
+2026-10-08,Ramen,Noodle House,Food,245.75,Cash
+2026-10-08,Lunch,Golden Spoon Diner,Food,180.50,E-wallet
+2026-10-09,Dinner,Golden Spoon Diner,Food,430.50,Cash
+2026-10-09,Bread and eggs,Neighborhood Store,Groceries,140.50,Debit card
+2026-10-10,Electricity bill,PowerGrid Electric,Bills,1510.75,Debit card
+2026-10-10,School supplies,Book Nook,Education,580.00,E-wallet
+2026-10-10,Fuel,FuelUp Station,Transport,875.00,E-wallet
+2026-10-10,Dinner,Noodle House,Food,335.50,Cash
+2026-10-11,Lunch,Campus Canteen,Food,95.50,Cash
+2026-10-11,Pizza slice,Pizza Corner,Food,555.25,Debit card
+2026-10-11,Breakfast,Corner Cafe,Food,140.50,E-wallet
+2026-10-12,Water bill,AquaFlow Water,Bills,525.00,Debit card
+2026-10-12,Coffee,Corner Cafe,Food,95.50,E-wallet
+2026-10-12,Ride to mall,QuickRide,Transport,390.00,E-wallet
+2026-10-13,Pizza slice,Pizza Corner,Food,435.25,E-wallet
+2026-10-13,Bus fare,City Bus,Transport,40.50,E-wallet
+2026-10-14,Pizza slice,Pizza Corner,Food,540.00,Debit card
+2026-10-14,Ride to mall,QuickRide,Transport,135.75,Cash
+2026-10-14,Fuel,FuelUp Station,Transport,1075.00,Cash
+2026-10-15,Streaming subscription,StreamPlus,Entertainment,199.00,E-wallet
+2026-10-15,Pizza night,Pizza Corner,Food,340.00,E-wallet
+2026-10-16,Bread and eggs,Neighborhood Store,Groceries,195.00,Debit card
+2026-10-16,Dinner,Noodle House,Food,285.50,Cash
+2026-10-17,Doctor consultation,City Clinic,Health,975.50,Debit card
+2026-10-17,Ride home,QuickRide,Transport,285.00,E-wallet
+2026-10-17,Fruits and vegetables,Green Market,Groceries,545.75,E-wallet
+2026-10-18,Dinner,Noodle House,Food,205.25,E-wallet
+2026-10-18,Shoes,StyleHub,Shopping,440.00,Debit card
+2026-10-19,Fuel,FuelUp Station,Transport,640.25,E-wallet
+2026-10-19,Doctor consultation,City Clinic,Health,575.25,Cash
+2026-10-20,Lunch,Campus Canteen,Food,125.00,Cash
+2026-10-21,Pizza night,Pizza Corner,Food,480.00,Cash
+2026-10-21,Notebooks,Book Nook,Education,1005.75,E-wallet
+2026-10-22,Dinner,Noodle House,Food,235.00,Cash
+2026-10-22,Ride to mall,QuickRide,Transport,340.00,Cash
+2026-10-22,Lunch,Golden Spoon Diner,Food,450.75,E-wallet
+2026-10-23,Doctor consultation,City Clinic,Health,505.25,Debit card
+2026-10-24,Doctor consultation,City Clinic,Health,820.25,Debit card
+2026-10-24,Ride to mall,QuickRide,Transport,260.00,Cash
+2026-10-24,Birthday dinner,Golden Spoon Diner,Food,3200.00,E-wallet
+2026-10-25,Pizza slice,Pizza Corner,Food,500.00,E-wallet
+2026-10-25,Fruits and vegetables,Green Market,Groceries,290.75,Debit card
+2026-10-25,Train card top-up,Metro Rail,Transport,210.00,Cash
+2026-10-26,Lunch,Golden Spoon Diner,Food,230.00,E-wallet
+2026-10-26,Drinks,Neighborhood Store,Groceries,160.25,Cash
+2026-10-27,Ride to school,QuickRide,Transport,320.75,E-wallet
+2026-10-27,Snacks,Campus Canteen,Food,130.50,E-wallet
+2026-10-28,Dinner,Golden Spoon Diner,Food,195.25,E-wallet
+2026-10-28,Snacks,Campus Canteen,Food,135.00,Cash
+2026-10-29,Groceries,FreshMart,Groceries,1445.50,Cash
+2026-10-29,Medicine,CarePlus Pharmacy,Health,760.25,Cash
+2026-10-29,Ride to school,QuickRide,Transport,220.25,E-wallet
+2026-10-30,Fuel,FuelUp Station,Transport,1130.75,Cash
+2026-10-31,Pizza slice,Pizza Corner,Food,420.25,E-wallet
+2026-10-31,Bus fare,City Bus,Transport,25.00,E-wallet
+2026-10-31,Train card top-up,Metro Rail,Transport,125.00,E-wallet
+2026-11-01,Mobile load,MobileOne,Bills,580.00,Debit card
+2026-11-01,Lunch,Golden Spoon Diner,Food,380.75,E-wallet
+2026-11-01,Online course,LearnOnline,Education,1805.75,E-wallet
+2026-11-02,Ride to mall,QuickRide,Transport,380.00,Cash
+2026-11-03,Lunch with friends,Golden Spoon Diner,Food,445.00,Cash
+2026-11-03,Online course,LearnOnline,Education,1295.00,Cash
+2026-11-04,Ramen,Noodle House,Food,365.00,Cash
+2026-11-04,USB drive,TechZone,Shopping,1435.00,E-wallet
+2026-11-05,Internet bill,FiberNet Internet,Bills,1299.00,E-wallet
+2026-11-05,Fuel,FuelUp Station,Transport,670.00,E-wallet
+2026-11-06,Lunch,Golden Spoon Diner,Food,190.50,Cash
+2026-11-06,Home items,Online Bazaar,Shopping,930.50,E-wallet
+2026-11-07,Game purchase,GameVault,Entertainment,680.50,E-wallet
+2026-11-07,Ride to mall,QuickRide,Transport,325.25,E-wallet
+2026-11-07,Dinner,Noodle House,Food,335.50,E-wallet
+2026-11-08,Pizza night,Pizza Corner,Food,520.75,Cash
+2026-11-08,USB drive,TechZone,Shopping,475.75,E-wallet
+2026-11-08,Fuel,FuelUp Station,Transport,770.50,E-wallet
+2026-11-09,Fuel,FuelUp Station,Transport,565.00,Cash
+2026-11-09,Lunch,Campus Canteen,Food,145.00,Debit card
+2026-11-10,Electricity bill,PowerGrid Electric,Bills,1975.50,E-wallet
+2026-11-10,Lunch with friends,Golden Spoon Diner,Food,185.75,Cash
+2026-11-11,Ride home,QuickRide,Transport,395.25,E-wallet
+2026-11-11,Drinks,Neighborhood Store,Groceries,150.50,E-wallet
+2026-11-11,Snacks,Campus Canteen,Food,105.75,E-wallet
+2026-11-12,Water bill,AquaFlow Water,Bills,410.75,E-wallet
+2026-11-12,Game purchase,GameVault,Entertainment,125.25,Cash
+2026-11-12,Fuel,FuelUp Station,Transport,605.50,E-wallet
+2026-11-13,Ride home,QuickRide,Transport,285.50,E-wallet
+2026-11-13,Bread and eggs,Neighborhood Store,Groceries,175.75,Debit card
+2026-11-14,Snacks,Neighborhood Store,Groceries,70.25,Debit card
+2026-11-14,Lunch,Campus Canteen,Food,110.00,Cash
+2026-11-15,Streaming subscription,StreamPlus,Entertainment,199.00,Debit card
+2026-11-15,T-shirt,StyleHub,Shopping,1870.00,E-wallet
+2026-11-15,Bus fare,City Bus,Transport,35.25,E-wallet
+2026-11-16,Train card top-up,Metro Rail,Transport,35.25,E-wallet
+2026-11-16,Bus fare,City Bus,Transport,30.75,Cash
+2026-11-16,Iced latte,Corner Cafe,Food,110.00,Debit card
+2026-11-17,Dinner,Noodle House,Food,340.00,E-wallet
+2026-11-17,Online course,LearnOnline,Education,1985.00,E-wallet
+2026-11-18,Jeans,StyleHub,Shopping,2480.00,E-wallet
+2026-11-18,Pizza slice,Pizza Corner,Food,150.00,Cash
+2026-11-18,Pizza slice,Pizza Corner,Food,420.00,E-wallet
+2026-11-19,Snacks,Campus Canteen,Food,85.00,Cash
+2026-11-20,Train fare,Metro Rail,Transport,280.50,Cash
+2026-11-20,Printing,PrintPoint,Education,95.75,Cash
+2026-11-21,Lunch with friends,Golden Spoon Diner,Food,400.75,E-wallet
+2026-11-21,Lunch with friends,Golden Spoon Diner,Food,365.25,E-wallet
+2026-11-21,Pizza night,Pizza Corner,Food,565.50,Debit card
+2026-11-22,Online course,LearnOnline,Education,545.50,E-wallet
+2026-11-22,Bus fare,City Bus,Transport,30.25,E-wallet
+2026-11-22,Snacks,Campus Canteen,Food,140.00,Cash
+2026-11-23,Lunch with friends,Golden Spoon Diner,Food,265.50,Cash
+2026-11-23,Dinner,Noodle House,Food,250.50,Cash
+2026-11-24,Pizza slice,Pizza Corner,Food,415.25,E-wallet
+2026-11-25,Ramen,Noodle House,Food,300.50,E-wallet
+2026-11-26,Pizza night,Pizza Corner,Food,505.25,Cash
+2026-11-27,Fuel,FuelUp Station,Transport,595.50,E-wallet
+2026-11-27,Train fare,Metro Rail,Transport,145.75,E-wallet
+2026-11-28,Drinks,Neighborhood Store,Groceries,240.75,Debit card
+2026-11-28,Fuel,FuelUp Station,Transport,595.00,E-wallet
+2026-11-28,Snacks,Campus Canteen,Food,140.50,E-wallet
+2026-11-28,Winter jacket,StyleHub,Shopping,2750.00,Debit card
+2026-11-29,Lunch,Campus Canteen,Food,90.25,Cash
+2026-11-29,Ride home,QuickRide,Transport,410.50,E-wallet
+2026-11-29,Notebooks,Book Nook,Education,615.75,E-wallet
+2026-11-30,First aid,CarePlus Pharmacy,Health,900.00,Debit card
